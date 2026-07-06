@@ -1,0 +1,36 @@
+{
+  "en": {
+    "title": "Civic Issues",
+    "select_category": "SELECT CATEGORY",
+    "road": "Road",
+    "water": "Water",
+    "sanitation": "Sanitation",
+    "description": "DESCRIPTION",
+    "placeholder": "Describe the issue (max 200 chars)...",
+    "hold_to_speak": "Hold to Speak",
+    "add_photo": "ADD PHOTO",
+    "upload_text": "Take or Upload Photo (max 10MB)",
+    "submit": "SUBMIT ISSUE",
+    "submitted": "Submitted",
+    "under_review": "Under Review",
+    "in_progress": "In Progress",
+    "resolved": "Resolved"
+  },
+  "hi": {
+    "title": "मुद्दे",
+    "select_category": "श्रेणी चुनें",
+    "road": "सड़क",
+    "water": "पानी",
+    "sanitation": "स्वच्छता",
+    "description": "विवरण",
+    "placeholder": "मुद्दे का वर्णन करें (अधिकतम 200 अक्षर)...",
+    "hold_to_speak": "बोलने के लिए दबाएँ",
+    "add_photo": "फोटो जोड़ें",
+    "upload_text": "फोटो लें या अपलोड करें (अधिकतम 10MB)",
+    "submit": "मुद्दा जमा करें",
+    "submitted": "जमा",
+    "under_review": "समीक्षा के अधीन",
+    "in_progress": "प्रगति में",
+    "resolved": "समाधान हुआ"
+  }
+}
